@@ -13,3 +13,5 @@ Functional tests provide the output to allow comparison to specification.
 
 >Getting **really** hungry now and functional testing is not really on my radar.
 I suppose that a few more lines of type will be required and some different types of formatting.
+
+~~this is strikethrough~~ :smile:
