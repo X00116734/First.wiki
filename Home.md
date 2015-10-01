@@ -1,1 +1,1 @@
-Welcome to the First wiki!
+Welcome to the First wiki! I am trying to learn the use of Github
