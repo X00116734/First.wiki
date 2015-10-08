@@ -11,3 +11,5 @@ first head| second head
 ---------|------------
 hello|hello
 there|there
+
+>an example of block text
