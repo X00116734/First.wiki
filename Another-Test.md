@@ -5,4 +5,5 @@
 
 *an example of italic text*
 
-*this is an example of a list *this is another
+1 this is an example of a list
+2 this is another
